@@ -98,7 +98,7 @@
     </bpmn:textAnnotation>
     <bpmn:association id="AssociacaoContestacao" sourceRef="NotaContestacao" targetRef="JuncaoConciliacao" />
     <bpmn:textAnnotation id="NotaPrazo">
-      <bpmn:text>Prazo do juiz: 30 dias úteis contados da Conclusão (art. 226). Medido à parte, na seção 4.3.</bpmn:text>
+      <bpmn:text>Prazo do juiz: 30 dias úteis contados da Conclusão (art. 226). Medido à parte, na seção 4.2.</bpmn:text>
     </bpmn:textAnnotation>
     <bpmn:association id="AssociacaoPrazo" sourceRef="NotaPrazo" targetRef="Sentenca" />
   </bpmn:process>

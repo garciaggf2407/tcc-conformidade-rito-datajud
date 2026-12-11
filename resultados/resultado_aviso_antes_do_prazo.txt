@@ -1,0 +1,22 @@
+Conclusões: 17980; sentenças medidas: 2392
+Sentenças acima de 30 dias úteis: 452 de 2392 (18.9%); mediana 52
+
+De quanto é o atraso (dias úteis da Conclusão à sentença):
+       31 a 45: 159 de 452 (35.2%)
+       46 a 60: 125 de 452 (27.7%)
+       61 a 90: 139 de 452 (30.8%)
+    91 ou mais: 29 de 452 (6.4%)
+
+Tipo da Conclusão: {'para despacho': 10359, 'para decisão': 5694, 'para julgamento': 1927}
+Tipo da Conclusão nas sentenças atrasadas: {'para julgamento': 311, 'para decisão': 78, 'para despacho': 63}
+
+Aviso simulado nas Conclusões para julgamento:
+  no 15º dia útil: avisos em 642 de 1927 (33.3%) Conclusões
+    sem ato do juiz até o 30º dia: 424 de 642 (66.0%)
+    sentenças atrasadas alcançadas: 311 de 452 (68.8%)
+  no 20º dia útil: avisos em 571 de 1927 (29.6%) Conclusões
+    sem ato do juiz até o 30º dia: 424 de 571 (74.3%)
+    sentenças atrasadas alcançadas: 311 de 452 (68.8%)
+  no 25º dia útil: avisos em 480 de 1927 (24.9%) Conclusões
+    sem ato do juiz até o 30º dia: 424 de 480 (88.3%)
+    sentenças atrasadas alcançadas: 311 de 452 (68.8%)
